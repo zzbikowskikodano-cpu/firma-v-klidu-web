@@ -41,6 +41,10 @@ a{color:inherit}button{font:inherit;color:inherit}
 .js .copy li{color:#93836f}.js .copy li.on{color:var(--ink)}
 .js .hero{position:absolute;inset:0 var(--gut);padding-top:clamp(92px,14vh,150px)}
 .js .first .copy{opacity:0}
+@media(min-width:761px) and (min-aspect-ratio:1/1){
+ .js .hero{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;right:auto;width:54vw;padding:70px 0 0}
+ .js .hero h1{font-size:clamp(38px,5.1vw,104px)}.js .hero p{margin-top:24px}.js .go{justify-content:flex-start;margin-top:34px}
+}
 .js .end .pin{align-items:flex-start;justify-content:center;padding-top:clamp(92px,13vh,140px)}.js .end .copy{width:auto}
 .band{padding:clamp(84px,9.5vw,170px) var(--gut)}
 .band>h2,.intro h2{max-width:13em}
@@ -89,7 +93,7 @@ footer.band{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betw
 @media(max-width:760px),(max-aspect-ratio:1/1){
  .js .pin{align-items:flex-end;padding-bottom:max(28px,env(safe-area-inset-bottom))}
  .js .copy{width:100%}.copy p{margin-top:12px}.copy ul{margin-top:16px;gap:4px}
- .js .hero{padding-top:92px}.hero p{margin-top:14px}.go{margin-top:16px}
+ .js .hero{padding-top:92px}.hero h1{font-size:clamp(28px,9.1vw,84px)}.hero p{margin-top:14px}.go{margin-top:16px;gap:4px 14px}
 }
 @media(max-width:760px){
  body{font-size:17px}
