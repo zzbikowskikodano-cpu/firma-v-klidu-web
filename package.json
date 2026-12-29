@@ -1,0 +1,15 @@
+{
+  "name": "firma-v-klidu-web",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/prehravac.js --bundle --minify --format=iife --target=es2020 --outfile=site.js",
+    "dev": "esbuild src/prehravac.js --bundle --format=iife --outfile=site.js --watch"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

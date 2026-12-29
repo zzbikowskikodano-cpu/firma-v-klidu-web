@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#120d09">
+<title>Aplikace Firma v klidu</title>
+<link rel="stylesheet" href="aplikace.css">
+<script src="aplikace.js" defer></script>
+</head>
+<body>
+<aside class="side">
+  <a class="logo" href="#prehled">Firma v klidu</a>
+  <nav id="nav" aria-label="Části aplikace"></nav>
+  <div class="firm"><b>Servis Forma</b><span>Ukázková firma, vymyšlená data</span><a href="index.html">Zpět na web</a></div>
+</aside>
+<main>
+  <section class="left">
+    <header class="head"><h1 id="title"></h1><p id="lead"></p></header>
+    <div id="ask-box" class="ask">
+      <form id="ask"><label for="q">Zeptejte se asistenta</label><div><input id="q" name="q" maxlength="240" autocomplete="off" placeholder="Třeba: Co dnes hoří?"><button type="submit">Zeptat se</button></div></form>
+      <div class="hints" id="hints"></div>
+      <div class="answer" id="answer" aria-live="polite" hidden></div>
+    </div>
+    <div id="week"></div>
+    <div class="filters" id="filters" role="group" aria-label="Zobrazit"></div>
+    <div id="list"></div>
+  </section>
+  <section class="right" id="detail" aria-label="Detail položky" tabindex="-1"></section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>

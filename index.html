@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#120d09">
+<meta name="description" content="AI recepční vezme hovor, když nemůžete. E-maily, objednávky a faktury malé firmy srovná do jednoho přehledu.">
+<title>Firma v klidu</title>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#ukazka">Přeskočit animaci</a>
+<header class="top">
+  <a class="logo" href="#">Firma v klidu</a>
+  <nav aria-label="Hlavní navigace">
+    <a href="#jak">Jak to funguje</a>
+    <a href="#ukazka">Ukázka</a>
+    <a href="#pilot">Jak začít</a>
+    <a href="#cena">Cena</a>
+    <a href="#otazky">Otázky</a>
+  </nav>
+  <a class="btn" href="aplikace.html">Vyzkoušet aplikaci</a>
+</header>
+
+<main>
+<div class="story" id="story">
+  <span id="jak"></span>
+  <div class="rail" aria-hidden="true"><div class="stage"><canvas id="gl"></canvas></div></div>
+  <section class="ch first" id="hovory" data-scene="telefon"><div class="pin"><div class="hero">
+    <h1>Vy děláte řemeslo. <span>Telefon zvedneme my.</span></h1>
+    <p>AI recepční, <span class="nb">e-maily</span>, objednávky a faktury v jednom přehledu.</p>
+    <div class="go"><a class="btn solid" href="aplikace.html">Vyzkoušet aplikaci</a><a class="more" href="#ukazka">Projít ukázkový den</a></div>
+  </div><img class="still" src="snimky/telefon-000.webp" alt="" width="1200" height="1200"><div class="copy">
+    <h2>Jste pod kotlem. Recepční mluví.</h2>
+    <p>Převezme hovor, který nestihnete, a zeptá se na to, co byste se ptali vy.</p>
+    <ul><li>Zjistí jméno a kontakt.</li><li>Zapíše, co je potřeba.</li><li>Pošle vám shrnutí.</li></ul>
+  </div></div></section>
+  <section class="ch" id="emaily" data-scene="obalka"><div class="pin"><img class="still" src="snimky/obalka-047.webp" alt="" width="1200" height="1200" loading="lazy"><div class="copy">
+    <h2><span class="nb">E-mail</span>, který nezapadne.</h2>
+    <p>Z dlouhé zprávy zůstane to, na čem záleží.</p>
+    <ul><li>Kdo píše a co chce.</li><li>Na co čeká.</li><li>Původní zpráva po ruce.</li></ul>
+  </div></div></section>
+  <section class="ch" id="objednavky" data-scene="krabice"><div class="pin"><img class="still" src="snimky/krabice-046.webp" alt="" width="1200" height="1200" loading="lazy"><div class="copy">
+    <h2>Objednávka, položku po položce.</h2>
+    <p>Přijde telefonem nebo <span class="nb">e-mailem</span> a rozepíše se sama.</p>
+    <ul><li>Položky a počty.</li><li>Dotaz, když něco chybí.</li><li>Vy jen potvrdíte.</li></ul>
+  </div></div></section>
+  <section class="ch" id="faktury" data-scene="faktura"><div class="pin"><img class="still" src="snimky/faktura-047.webp" alt="" width="1200" height="1200" loading="lazy"><div class="copy">
+    <h2>Fakturu přečteme. Schválíte ji vy.</h2>
+    <p>Údaje z PDF se zapíšou do přehledu.</p>
+    <ul><li>Dodavatel a splatnost.</li><li>Částka k úhradě.</li><li>Nic se nepošle bez vás.</li></ul>
+  </div></div></section>
+  <section class="ch end" id="prehled" data-scene="tablet"><div class="pin"><div class="copy">
+    <h2>Čtyři věci. A máte čisto.</h2>
+    <p>Všechno, co dnes čeká na vás, na jedné obrazovce.</p>
+  </div><img class="still" src="snimky/tablet-039.webp" alt="" width="1200" height="1200" loading="lazy"></div></section>
+</div>
+
+<section class="demo band" id="ukazka">
+  <div class="intro"><h2>Vyřiďte si jeden den</h2><p>Ráno v ukázkovém servisu. Vyberte položku a odbavte ji.</p></div>
+  <div class="tablet"><div class="screen">
+    <div class="bar"><b>Co dnes vyřídit</b><span>Servis Forma</span></div>
+    <div class="desk">
+      <div class="tasks" id="tasks"></div>
+      <div class="detail" id="detail" aria-live="polite"></div>
+    </div>
+  </div></div>
+</section>
+
+<div class="light">
+<section class="split band">
+  <h2>Z osmi věcí vám zbydou tři</h2>
+  <ul class="veci"><li class="samo"><span>Zvednout telefon</span><small>Samo</small></li><li class="samo"><span>Zapsat požadavek</span><small>Samo</small></li><li class="vy"><span>Zavolat zákazníkovi zpět</span><small>Vy</small></li><li class="samo"><span>Rozepsat objednávku</span><small>Samo</small></li><li class="vy"><span>Potvrdit objednávku</span><small>Vy</small></li><li class="samo"><span>Přečíst a uložit fakturu</span><small>Samo</small></li><li class="samo"><span>Pohlídat splatnost</span><small>Samo</small></li><li class="vy"><span>Schválit fakturu</span><small>Vy</small></li></ul>
+</section>
+
+<section class="pilot band" id="pilot">
+  <h2>Začneme jen nezvednutými hovory</h2>
+  <div class="dny" aria-hidden="true"><i class="klic"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="klic"></i></div>
+  <div class="steps">
+    <div><h3>Nastavíme recepční</h3><p>Domluvíme, na co se má ptát a komu posílat shrnutí.</p></div>
+    <div><h3>14 dní běží</h3><p>Zapojí se, jen když nezvednete. Všechno ostatní děláte jako dosud.</p></div>
+    <div><h3>Spočítáme výsledek</h3><p>Kolik poptávek zachytila a kolik z nich vedlo k zakázce.</p></div>
+  </div>
+</section>
+
+</div>
+
+<section class="price band" id="cena">
+  <h2>Platíte za to, co používáte</h2>
+  <div class="parts">
+    <div><h3>Nastavení</h3><b>Jednou</b><p>Recepční, schránky a přehled připravíme podle vaší firmy.</p></div>
+    <div><h3>Správa</h3><b>Měsíčně</b><p>Podle modulů, které máte zapnuté.</p></div>
+    <div><h3>Hovory</h3><b>Podle počtu</b><p>Jen ty, které recepční opravdu převezme.</p></div>
+  </div>
+</section>
+
+<section class="faq band" id="otazky">
+  <h2>Než se zeptáte</h2>
+  <div>
+    <details open><summary>Co když recepční něčemu nerozumí?</summary><p>Zapíše kontakt a důvod hovoru a předá ho vám. Složitější zakázky má předávat člověku vždycky.</p></details>
+    <details><summary>Zaplatí nebo potvrdí něco beze mě?</summary><p>Ne. Faktury schvalujete vy a objednávky potvrzujete vy. Aplikace je připraví.</p></details>
+    <details><summary>Musím zapnout všechno najednou?</summary><p>Ne. Začíná se nezvednutými hovory. <span class="nb">E-maily</span>, kalendář, objednávky a faktury se přidávají, až když dávají smysl.</p></details>
+    <details><summary>Dostanu se k původní zprávě nebo faktuře?</summary><p>Ano. Z každé položky otevřete původní <span class="nb">e-mail</span>, shrnutí hovoru nebo PDF.</p></details>
+  </div>
+</section>
+
+<section class="last band">
+  <h2>Projděte si celou aplikaci.</h2>
+  <a class="btn solid" href="aplikace.html">Vyzkoušet aplikaci</a>
+</section>
+</main>
+<footer class="band"><span>Firma v klidu</span><span>Jména, firmy a částky na stránce jsou ukázkové.</span></footer>
+</body>
+</html>
